@@ -1,0 +1,2 @@
+# suma-assets
+logo
